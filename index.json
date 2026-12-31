@@ -18,6 +18,23 @@
       "baseURL": "https://nnhm5.org",
       "downloadURL": "zh.niaoniao-v2.aix",
       "iconURL": "zh.niaoniao-v2.png"
+    },
+    {
+      "id": "zh.hanmanjidi",
+      "name": "韩漫基地",
+      "version": 1,
+      "languages": [
+        "zh"
+      ],
+      "contentRating": 2,
+      "altNames": [
+        "韓漫基地",
+        "Hanman Jidi"
+      ],
+      "minAppVersion": "0.8.3",
+      "baseURL": "https://hmjd8.com",
+      "downloadURL": "zh.hanmanjidi-v1.aix",
+      "iconURL": "zh.hanmanjidi-v1.png"
     }
   ]
 }

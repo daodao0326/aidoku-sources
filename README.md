@@ -4,13 +4,22 @@
 
 ## 添加订阅
 
-在 Aidoku 的源列表中添加以下地址，然后选择「鸟鸟韩漫」安装。
+在 Aidoku 的源列表中添加以下地址，然后选择「鸟鸟韩漫」或「韩漫基地」安装。
 
 ```text
 https://raw.githubusercontent.com/daodao0326/aidoku-sources/main/index.min.json
 ```
 
-已订阅的用户可刷新源列表，选择「鸟鸟韩漫」更新到 v2。也可以[直接下载 v2 安装包](https://raw.githubusercontent.com/daodao0326/aidoku-sources/main/zh.niaoniao-v2.aix)，在「文件」中分享给 Aidoku 打开。
+已订阅的用户刷新「漫源 · Aidoku」即可看到两个源。也可以下载下方安装包，在「文件」中分享给 Aidoku 打开。
+
+| 漫画源 | 安装包 |
+| --- | --- |
+| 鸟鸟韩漫 | [下载 v2](https://raw.githubusercontent.com/daodao0326/aidoku-sources/main/zh.niaoniao-v2.aix) |
+| 韩漫基地 | [下载 v1](https://raw.githubusercontent.com/daodao0326/aidoku-sources/main/zh.hanmanjidi-v1.aix) |
+
+## 韩漫基地 v1
+
+支持搜索、筛选、排行和章节阅读。可在来源设置中选择两个内置域名之一，点「检测当前线路」检查更新页是否可用。如加载异常，可更换源地址或切换移动端 UA。
 
 ## 鸟鸟韩漫 v2
 
