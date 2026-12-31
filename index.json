@@ -16,8 +16,8 @@
       ],
       "minAppVersion": "0.8.3",
       "baseURL": "https://nnhm5.org",
-      "downloadURL": "zh.niaoniao-v2.aix",
-      "iconURL": "zh.niaoniao-v2.png"
+      "downloadURL": "zh.niaoniao-v4.aix",
+      "iconURL": "zh.niaoniao-v4.png"
     },
     {
       "id": "zh.hanmanjidi",
@@ -33,8 +33,8 @@
       ],
       "minAppVersion": "0.8.3",
       "baseURL": "https://hmjd8.com",
-      "downloadURL": "zh.hanmanjidi-v1.aix",
-      "iconURL": "zh.hanmanjidi-v1.png"
+      "downloadURL": "zh.hanmanjidi-v3.aix",
+      "iconURL": "zh.hanmanjidi-v3.png"
     }
   ]
 }
