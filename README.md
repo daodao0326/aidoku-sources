@@ -14,17 +14,15 @@ https://raw.githubusercontent.com/daodao0326/aidoku-sources/main/index.min.json
 
 | 漫画源 | 安装包 |
 | --- | --- |
-| 鸟鸟韩漫 | [下载 v2](https://raw.githubusercontent.com/daodao0326/aidoku-sources/main/zh.niaoniao-v2.aix) |
-| 韩漫基地 | [下载 v1](https://raw.githubusercontent.com/daodao0326/aidoku-sources/main/zh.hanmanjidi-v1.aix) |
+| 鸟鸟韩漫 | [下载 v4](https://raw.githubusercontent.com/daodao0326/aidoku-sources/main/zh.niaoniao-v4.aix) |
+| 韩漫基地 | [下载 v3](https://raw.githubusercontent.com/daodao0326/aidoku-sources/main/zh.hanmanjidi-v3.aix) |
 
-## 韩漫基地 v1
+## 鸟鸟韩漫 v4 和韩漫基地 v3
 
-支持搜索、筛选、排行和章节阅读。可在来源设置中选择两个内置域名之一，点「检测当前线路」检查更新页是否可用。如加载异常，可更换源地址或切换移动端 UA。
+本次更新改用静态设置，修复打开「图源设置」时出现的「解码错误」。保留原有的图源 ID、作品和章节编号，可直接覆盖更新。
 
-## 鸟鸟韩漫 v2
-
-在来源设置的「网页请求」中，点「测速当前线路」或「测速全部线路」。全部测速完成后，点「线路域名」查看 9 条线路各自的更新页耗时或失败原因。测速会标出最快的可用线路，切换需要手动选择。移动端和桌面端 UA 的测速记录分别保存。
-
-本次更新也修复了将详情页推荐误当成列表的问题，并在正文图片编号缺失或乱序时提示重试。保留原有作品和章节编号。
+- 在「默认网址」中选择内置线路。站点更换域名后，可在「自订网址」中填写完整的站点根网址，留空时恢复所选的默认网址。
+- 在「网页请求」中可切换移动端 UA，并检测当前使用的线路。
+- 鸟鸟韩漫还可对 9 条内置线路测速。在「各线路测速结果」中查看移动端和桌面端的记录，测速后可手动选择线路。
 
 本仓库只提供阅读器扩展及订阅文件，不存储漫画内容。
