@@ -22,7 +22,7 @@
     {
       "id": "zh.hanmanjidi",
       "name": "韩漫基地",
-      "version": 3,
+      "version": 4,
       "languages": [
         "zh"
       ],
@@ -33,8 +33,8 @@
       ],
       "minAppVersion": "0.8.3",
       "baseURL": "https://hmjd8.com",
-      "downloadURL": "zh.hanmanjidi-v3.aix",
-      "iconURL": "zh.hanmanjidi-v3.png"
+      "downloadURL": "zh.hanmanjidi-v4.aix",
+      "iconURL": "zh.hanmanjidi-v4.png"
     }
   ]
 }
