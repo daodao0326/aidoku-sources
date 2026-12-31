@@ -4,7 +4,7 @@
     {
       "id": "zh.niaoniao",
       "name": "鸟鸟韩漫",
-      "version": 1,
+      "version": 2,
       "languages": [
         "zh"
       ],
@@ -16,8 +16,8 @@
       ],
       "minAppVersion": "0.8.3",
       "baseURL": "https://nnhm5.org",
-      "downloadURL": "zh.niaoniao-v1.aix",
-      "iconURL": "zh.niaoniao-v1.png"
+      "downloadURL": "zh.niaoniao-v2.aix",
+      "iconURL": "zh.niaoniao-v2.png"
     }
   ]
 }
